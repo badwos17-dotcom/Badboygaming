@@ -2,13 +2,13 @@
 
 ## BadBoy Rally Caller 🐆
 
-Whiteout Survival auto rally caller — Polar rallies, 1-troop deploy, marches-full wait, stamina refill.
+Whiteout Survival auto rally caller — Polar rallies, Auto Beast Hunting, 1-troop Polar deploy, marches-full wait, stamina refill, miss-click recovery to world map.
 
 ### Download
 
-[Download BadBoy Rally Caller v0.5.3 (APK)](https://muse.ai/files/1456486180892141/1506673691668796/r5vvkvubmfrt7u7tdstr4vpx/BadBoyRallyCaller-M3-debug.apk)
+[Download BadBoy Rally Caller v0.6.0 (APK)](https://muse.ai/files/1456486180892141/1916604532668836/wsxs7psu44ttvepqcwkcchpm/BadBoyRallyCaller-M3-debug.apk)
 
-Link valid until 2 Jan 2027, 8:33 PM Riyadh. New link on Discord after that.
+Link valid until 2 Jan 2027, 10:45 PM Riyadh. New link on Discord after that.
 
 ### Price
 
